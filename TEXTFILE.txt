@@ -1,0 +1,3 @@
+unlike the movies pulled from API, these rankings are based on actual user searches in the app.
+The more number of times a movie is searched in the app more likely it will be seen in top 5 recommendations.
+
